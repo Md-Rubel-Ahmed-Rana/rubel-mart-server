@@ -14,6 +14,8 @@ from app.middleware.cors import (
     setup_cors
 )
 from app.exceptions import (
+import utils.transport
+import utils.session
     register_exception_handlers
 )
 
